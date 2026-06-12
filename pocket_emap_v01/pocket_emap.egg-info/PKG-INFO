@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: pocket-emap
+Version: 0.1.0
+Summary: Minimal protein-ligand pocket electrostatic map and interaction-demand annotator
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: scipy

@@ -1,0 +1,13 @@
+name: pocket-emap
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - rdkit
+  - openmm
+  - ambertools
+  - pip
+  - pip:
+      - -e .

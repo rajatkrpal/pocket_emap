@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pocket-emap"
+version = "0.1.0"
+description = "Minimal protein-ligand pocket electrostatic map and interaction-demand annotator"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pocket_emap*"]
