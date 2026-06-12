@@ -11,7 +11,7 @@ pocket_emap_v01/*.pdb
 pocket_emap_v01/examples/
 pocket_emap_v01/ligands/
 emap_out/
-pocket_emap_v01/validation_out/
+validation_out/
 Capture.PNG
 
 #Jupyter
